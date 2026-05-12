@@ -18,6 +18,9 @@
 | 回声团子 | [`echo-dumpling/`](./echo-dumpling/) | 原创 | 安静、柔软的云朵猫头鹰风格 Codex 小宠物。 |
 | 春日流萤 | [`spring-liuying/`](./spring-liuying/) | 改编 | 春日手信装扮的流萤，化作小巧的 Codex 数字宠物。 |
 | Robin | [`robin/`](./robin/) | 改编 | 蓝白羽翼风格的小型 Codex 数字宠物。 |
+| 流萤·点燃星海 | [`full-state-liuying/`](./full-state-liuying/) | 改编 | 点燃星海状态的流萤，包含 SAM 装甲、能量翼和特殊动作印象。 |
+| living-liuying | [`living-liuying/`](./living-liuying/) | 改编 | 日常生活风格的 Q 版流萤 Codex 宠物。 |
+| 红蒂 | [`red-skadi/`](./red-skadi/) | 改编 | 银发、红眼、青绿色巫师帽与礼仪杖造型的红色斯卡蒂印象宠物。 |
 
 ## 使用方法
 
@@ -35,7 +38,7 @@ cp "$PET_ID/pet.json" "$PET_ID/spritesheet.webp" "${CODEX_HOME:-$HOME/.codex}/pe
 
 4. 重启或刷新 Codex，让新的宠物资源被加载。
 
-如果要安装其他宠物，只需要把 `PET_ID` 改成对应目录名，例如 `spring-liuying` 或 `robin`。
+如果要安装其他宠物，只需要把 `PET_ID` 改成对应目录名，例如 `spring-liuying`、`robin`、`full-state-liuying`、`living-liuying` 或 `red-skadi`。
 
 ### 让 codex-gpt 帮你安装
 
